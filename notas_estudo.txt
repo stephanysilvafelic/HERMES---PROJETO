@@ -1,0 +1,5 @@
+Notas de estudo sobre segurança defensiva:
+- Manter sistema operacional e aplicativos atualizados.
+- Aplicar regra de backup 3-2-1 com cópia offline.
+- Ativar autenticação multifator (MFA) nas contas principais.
+- Desconfiar de anexos e links inesperados (phishing).

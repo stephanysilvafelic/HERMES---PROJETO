@@ -1,0 +1,2 @@
+Relatório fictício utilizado apenas para validar o monitoramento de alterações
+de arquivos e a restauração por meio de cópias de segurança locais.
